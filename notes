@@ -1,0 +1,3 @@
+ -in react when we create a build a js file created and when our app loads this js file will be loaded first which is very heavy can lead to poor user experience and then useEffects will call then will update the state so this whole process takes a lot of time. but in case of next js it fetches the data at build time only then created its html css files and deploy it hence reduce the loading time.
+ -also next.js has good SEO then react.
+ -for 
