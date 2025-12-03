@@ -1,3 +1,14 @@
  -in react when we create a build a js file created and when our app loads this js file will be loaded first which is very heavy can lead to poor user experience and then useEffects will call then will update the state so this whole process takes a lot of time. but in case of next js it fetches the data at build time only then created its html css files and deploy it hence reduce the loading time.
  -also next.js has good SEO then react.
- -for 
+
+ -for navigation there are 2 methods: router.push or router.replace
+ -using router.push
+ 1. router.push({
+    pathname: "/settings/[username]",
+    query: { username: router.query.username }
+})
+2. onClick={(e)=>{router.push(`/settings/${router.query.username}`)}}
+-using router.replace
+onClick={(e)=>{router.replace(`/settings/${router.query.username}`)}}
+-router.reload()
+onClick={(e)=>router.reload()}
